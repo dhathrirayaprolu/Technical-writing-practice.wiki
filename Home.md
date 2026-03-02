@@ -13,6 +13,6 @@
 
 Welcome to the Technical-writing-practice wiki!
 
-[image](https://github.com/dhathrirayaprolu/Technical-writing-practice/blob/c621d6e7f27fa25965a4d0c228467084e5738345/img_1304.jpeg)
+![image](https://github.com/dhathrirayaprolu/Technical-writing-practice/blob/c621d6e7f27fa25965a4d0c228467084e5738345/img_1304.jpeg)
 
 [dhathrirayaprolu02@gmail.com] mailto:dhathrirayaprolu02@gmail.com
